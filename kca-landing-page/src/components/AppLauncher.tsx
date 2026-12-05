@@ -96,7 +96,7 @@ const apps: AppItem[] = [
     logo: '/app-pay.svg',
     color: 'pay',
     glow: 'rgba(255, 215, 0, 0.12)',
-    url: 'https://consult.codkon.com/pay',
+    url: 'https://pay.codkon.com',
   },
   {
     name: 'Kone Farms',

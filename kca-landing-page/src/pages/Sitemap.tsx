@@ -139,6 +139,12 @@ const Sitemap = ({ onBack }) => {
                   </a>
                   <span className="sitemap-link-desc">Ecosystem parent organization hub.</span>
                 </div>
+                <div className="sitemap-item">
+                  <a href="https://pay.codkon.com" className="sitemap-link" target="_blank" rel="noopener noreferrer">
+                    Kone Pay <FaExternalLinkAlt />
+                  </a>
+                  <span className="sitemap-link-desc">Unified checkout gateway, Mobile Money billing, and ecosystem payment ledger.</span>
+                </div>
               </div>
             </div>
 

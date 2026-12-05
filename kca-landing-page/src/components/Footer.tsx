@@ -74,6 +74,7 @@ const Footer = ({ onOpenPrivacy, onOpenTerms }) => {
             <a href="https://shop.codkon.com">Kone Shop</a>
             <a href="https://ai.codkon.com">Kone AI</a>
             <a href="https://warp.codkon.com">Kone Warp</a>
+            <a href="https://pay.codkon.com">Kone Pay</a>
           </div>
           <div className="link-group">
             <h3>Community</h3>

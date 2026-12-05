@@ -22,3 +22,4 @@ Kone Academy (KCA) operates a federated ecosystem of subdomains, each serving as
 2. **Constructionist Pedagogy**: Learning by making, physical computing (e.g., micro:bit, Arduino), and real-world community problem-solving.
 3. **Open-Source Contribution**: Standardizing open-source licenses, public repositories, and collaborative development.
 4. **Security by Design**: Enforcing strict SAST scans (Snyk) and secure-coding practices from inception.
+- [Kone Pay](https://pay.codkon.com/) - Unified checkout gateway, Mobile Money & card payments, and ecosystem billing ledger.
