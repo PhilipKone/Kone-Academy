@@ -13,3 +13,6 @@
 [submodule "Kone-Build"]
 	path = Kone-Build
 	url = https://github.com/PhilipKone/Kone-Build.git
+[submodule "Kone-Pay"]
+	path = Kone-Pay
+	url = https://github.com/PhilipKone/Kone-Pay.git
