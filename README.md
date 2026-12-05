@@ -523,7 +523,7 @@ This means:
 ### Contact & Support
 
 - **🌐 Website**: [koneacademy.io](https://academy.codkon.com/)
-- **📧 Email**: contact@koneacademy.io
+- **📧 Email**: philip@codkon.com
 - **📱 Phone**: +233 551 993 820
 - **📍 Location**: Accra, Ghana (Digital Address: GA-123-4567)
 - **🕒 Hours**: Monday-Friday, 9:00 AM - 5:00 PM GMT

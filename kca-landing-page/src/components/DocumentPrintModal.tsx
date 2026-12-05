@@ -219,7 +219,7 @@ const DocumentPrintModal: React.FC<DocumentPrintModalProps> = ({
                     <div className="info-line">
                       <strong>Verification Portal:</strong>{' '}
                       <span className="doc-verify-inline">
-                        <a href={verificationUrl} target="_blank" rel="noreferrer" className="doc-verify-link">koneacademy.io/verify</a>{' '}
+                        <a href={verificationUrl} target="_blank" rel="noreferrer" className="doc-verify-link">academy.codkon.com/verify</a>{' '}
                         <code className="pay-ref token-badge-inline">{token}</code>
                       </span>
                     </div>
@@ -364,7 +364,7 @@ const DocumentPrintModal: React.FC<DocumentPrintModalProps> = ({
             <footer className="doc-footer">
               <div className="doc-footer-meta">
                 <span>Kone Academy &bull; Codkon Technologies (Reg. No: BN413711026) &bull; Empowering Africa's Next-Generation Software Engineers</span>
-                <span>Document ID: {invoiceNumber} &bull; Verification URL: koneacademy.io/verify</span>
+                <span>Document ID: {invoiceNumber} &bull; Verification URL: academy.codkon.com/verify</span>
               </div>
             </footer>
 
